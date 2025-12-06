@@ -1,7 +1,6 @@
 import { Injectable } from '@nestjs/common';
-import { PrismaService } from 'src/prisma.service.js';
-import { Post, Prisma } from 'src/generated/prisma/client.js';
-import { skip } from 'node:test';
+import { PrismaService } from '../prisma.service.js';
+import { Post, Prisma } from '../generated/prisma/client.js';
 
 @Injectable()
 export class PostService {
